@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOLETOM BRUTO - StreetWar</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    @font-face {
+      font-family: "Satan";
+      src: url("fonts/Satan.ttf") format("truetype");
+    }
+
+    * {
+      font-family: "Satan", sans-serif !important;
+    }
+
+    /* imagem corrigida SEM ESTICAR */
+    .produto-imagem {
+      width: 360px;
+      height: auto;
+      border-radius: 10px;
+      border: 2px solid #222;
+      object-fit: cover;
+    }
+
+    .opcoes {
+      margin-top: 20px;
+      color: #fff;
+    }
+
+    .titulo-opcao {
+      color: #ff0000;
+      margin-bottom: 8px;
+      font-size: 18px;
+      display: block;
+    }
+
+    /* tamanhos */
+    .tamanhos button {
+      background: #111;
+      color: white;
+      border: 2px solid #ff0000;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 6px;
+      margin-right: 10px;
+      font-size: 16px;
+      transition: 0.2s;
+    }
+
+    .tamanhos button:hover,
+    .tamanhos .ativo {
+      background: #ff0000;
+    }
+
+    /* CORES – bolinhas */
+    .cores {
+      display: flex;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .cor-bolinha {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: 0.2s;
+    }
+
+    .cor-bolinha:hover,
+    .cor-ativa {
+      border-color: #ff0000;
+    }
+
+    /* cores */
+    .vermelho { background: red; }
+    .azul { background: blue; }
+    .roxo { background: purple; }
+
+  </style>
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo">BLICK</div>
+  <nav class="main-nav">
+    <a href="index.html">VOLTAR À LOJA</a>
+  </nav>
+</header>
+
+<section class="produto-detalhe">
+
+  <!-- imagem correta -->
+  <img src="hoddie.webp" alt="MOLETOM BRUTO" class="produto-imagem">
+
+  <div class="produto-info">
+    <h1>MOLETOM BRUTO</h1>
+    <p class="preco"><span class="preco-atual">R$ 389,00</span></p>
+
+    <p class="descricao">
+      Moletom premium pesado com interior flanelado, tecido grosso e modelagem oversized.
+      Perfeito para o streetwear real.
+    </p>
+
+    <!-- TAMANHOS -->
+    <div class="opcoes">
+      <span class="titulo-opcao">Tamanho:</span>
+
+      <div class="tamanhos">
+        <button class="ativo">P</button>
+        <button>M</button>
+        <button>G</button>
+        <button>GG</button>
+      </div>
+    </div>
+
+    <!-- CORES -->
+    <div class="opcoes">
+      <span class="titulo-opcao">Cor:</span>
+
+      <div class="cores">
+        <span class="cor-bolinha vermelho cor-ativa"></span>
+        <span class="cor-bolinha azul"></span>
+        <span class="cor-bolinha roxo"></span>
+      </div>
+    </div>
+
+    <button class="btn-comprar">ADICIONAR AO CARRINHO</button>
+  </div>
+
+</section>
+
+<script>
+  // troca de tamanho
+  const tamanhos = document.querySelectorAll(".tamanhos button");
+  tamanhos.forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelector(".tamanhos .ativo")?.classList.remove("ativo");
+      btn.classList.add("ativo");
+    });
+  });
+
+  // troca de cor
+  const cores = document.querySelectorAll(".cor-bolinha");
+  cores.forEach(c => {
+    c.addEventListener("click", () => {
+      document.querySelector(".cor-ativa")?.classList.remove("cor-ativa");
+      c.classList.add("cor-ativa");
+    });
+  });
+</script>
+
+</body>
+</html>

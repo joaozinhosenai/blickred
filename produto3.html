@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CALÇA FANTASMA - StreetWar</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    @font-face {
+      font-family: "Satan";
+      src: url("fonts/Satan.ttf") format("truetype");
+    }
+
+    * {
+      font-family: "Satan", sans-serif !important;
+    }
+
+    .opcoes {
+      margin-top: 20px;
+      color: #fff;
+    }
+
+    .opcoes label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 18px;
+      color: #ff0000;
+    }
+
+    select {
+      width: 180px;
+      padding: 10px;
+      background: #111;
+      color: #fff;
+      border: 2px solid #ff0000;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    select:hover {
+      border-color: #b30000;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="main-header">
+    <div class="logo">BLICK</div>
+    <nav class="main-nav">
+      <a href="index.html">VOLTAR À LOJA</a>
+    </nav>
+  </header>
+
+  <section class="produto-detalhe">
+    
+    <img src="skepta.avif" alt="CALÇA FANTASMA" class="produto-imagem">
+
+    <div class="produto-info">
+      <h1>CALÇA FANTASMA</h1>
+      <p class="preco"><span class="preco-atual">R$ 420,00</span></p>
+      <p class="descricao">Calça cargo larga com detalhes utilitários, conforto máximo e estilo underground real.</p>
+
+      <!-- TAMANHOS -->
+      <div class="opcoes">
+        <label for="tamanho">Tamanho:</label>
+        <select id="tamanho">
+          <option value="P">P</option>
+          <option value="M">M</option>
+          <option value="G">G</option>
+          <option value="GG">GG</option>
+        </select>
+      </div>
+
+      <!-- CORES -->
+      <div class="opcoes">
+        <label for="cor">Cor:</label>
+        <select id="cor">
+          <option value="vermelho">Vermelho</option>
+          <option value="azul">Azul</option>
+          <option value="roxo">Roxo</option>
+        </select>
+      </div>
+
+      <button class="btn-comprar">FINALIZAR COMPRA</button>
+    </div>
+
+  </section>
+
+</body>
+</html>
